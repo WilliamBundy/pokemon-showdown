@@ -1002,7 +1002,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 		pp: 30,
 		condition: {
 			inherit: true,
-			// I don't really know when this would be called, but I think 
+			// I don't really know when this would be called, but I think
 			// I'll need to override it so that it can't accidentally set
 			// duration to 3
 			durationCallback(target, source, effect) {
@@ -1093,7 +1093,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 	waterfall: {
 		inherit: true,
 		type: "Water",
-		basePower: 70,
+		basePower: 80,
 		accuracy: 100,
 		pp: 15,
 	},

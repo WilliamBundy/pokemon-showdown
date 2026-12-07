@@ -8304,6 +8304,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
   kangaskhan: {
     inherit: false,
     learnset: {
+		yawn: ["4L1"],
       cometpunch: ["4L1"],
       leer: ["4L1"],
       bite: ["4L1"],

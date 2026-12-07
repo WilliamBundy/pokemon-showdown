@@ -2101,6 +2101,11 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	},
 	cherrim: {
 		inherit: true,
+		baseStats: { hp: 70, atk: 80, def: 85, spa: 87, spd: 93, spe: 65},
+		abilities: { 0: "Flower Gift" },
+	},
+	cherrimsunshine: {
+		inherit: true,
 		baseStats: { hp: 70, atk: 80, def: 60, spa: 87, spd: 68, spe: 115},
 		abilities: { 0: "Flower Gift" },
 	},
