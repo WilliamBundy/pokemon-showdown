@@ -51641,7 +51641,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
       gigaimpact: ["6L1"],
       sludgewave: ["6L1"],
       camouflage: ["6L1"],
-      land’swrath: ["6L1"],
+      landswrath: ["6L1"],
       hyperbeam: ["6L1"],
       grassknot: ["6L1"],
       haze: ["6L1"],

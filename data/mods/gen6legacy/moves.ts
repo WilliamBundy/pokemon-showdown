@@ -2321,7 +2321,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 		pp: 20,
 		priority: 0,
 	},
-	land’swrath: {
+	landswrath: {
 		inherit: true,
 		type: "Ground",
 		basePower: 90,
