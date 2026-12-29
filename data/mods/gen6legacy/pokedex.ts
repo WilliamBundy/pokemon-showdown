@@ -434,7 +434,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedSpeciesDataTabl
 		baseStats: { hp: 50, atk: 60, def: 95, spa: 120, spd: 70, spe: 70},
 		abilities: { 0: "Magnet Pull", 1: "Analytic", 2: "Sturdy" },
 	},
-	farfetch’d: {
+	farfetchd: {
 		inherit: true,
 		baseStats: { hp: 67, atk: 80, def: 70, spa: 58, spd: 72, spe: 70},
 		abilities: { 0: "Keen Eye", 1: "Sniper", 2: "Inner Focus" },
