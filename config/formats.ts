@@ -30,7 +30,54 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		ruleset: ['PotD', 'Obtainable', 'Species Clause', 'HP Percentage Mod', 'Cancel Mod', 'Sleep Clause Mod', 'Illusion Level Mod'],
 	},
 	{
-		section: "Legacy Formats"
+		section: "Gen 6 Legacy Formats"
+	},
+	{
+		name: "[Gen 6] XYL BSS",
+		desc: "Battle Spot Singles-style battles using the regional dex from the X & Y Legacy romhack (pick 6, bring 3)",
+		mod: 'gen6legacy',
+		gameType: 'singles',
+		searchShow: true,
+		bestOfDefault: true,
+		rated: false,
+		ruleset: ['Obtainable', 'Team Preview', 'Species Clause', 'Nickname Clause', 'Item Clause = 1', 'Adjust Level Down = 50', 'Picked Team Size = Auto', 'Cancel Mod'],
+		banlist: ['Restricted Legendary'],
+	},
+	{
+		name: "[Gen 6] XYL VGC",
+		desc: "VGC-style double battles using the regional dex from the  X & Y Legacy romhack (pick 6, bring 4)",
+		mod: 'gen6legacy',
+		gameType: 'doubles',
+		searchShow: true,
+		bestOfDefault: true,
+		rated: false,
+		ruleset: ['Obtainable', 'Team Preview', 'Species Clause', 'Nickname Clause', 'Item Clause = 1', 'Adjust Level Down = 50', 'Picked Team Size = Auto', 'Cancel Mod'],
+		banlist: ['Restricted Legendary'],
+	},
+	{
+		name: "[Gen 6] XYL Natdex BSS",
+		desc: "Battle Spot Singles-style battles using the national dex from the X & Y Legacy romhack (pick 6, bring 3)",
+		mod: 'gen6legacy',
+		gameType: 'singles',
+		searchShow: true,
+		bestOfDefault: true,
+		rated: false,
+		ruleset: ['Obtainable', 'Team Preview', 'Species Clause', 'Nickname Clause', 'Item Clause = 1', 'Adjust Level Down = 50', 'Picked Team Size = Auto', 'Cancel Mod'],
+		banlist: ['Restricted Legendary'],
+	},
+	{
+		name: "[Gen 6] XYL Natdex VGC",
+		desc: "VGC-style double battles using the national dex from the  X & Y Legacy romhack (pick 6, bring 4)",
+		mod: 'gen6legacy',
+		gameType: 'doubles',
+		searchShow: true,
+		bestOfDefault: true,
+		rated: false,
+		ruleset: ['Obtainable', 'Team Preview', 'Species Clause', 'Nickname Clause', 'Item Clause = 1', 'Adjust Level Down = 50', 'Picked Team Size = Auto', 'Cancel Mod'],
+		banlist: ['Restricted Legendary'],
+	},
+	{
+		section: "Gen 4 Legacy Formats"
 	},
 	{
 		name: "[Gen 4] PtL BSS",
