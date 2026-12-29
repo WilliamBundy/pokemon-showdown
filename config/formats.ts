@@ -55,7 +55,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		banlist: ['Restricted Legendary'],
 	},
 	{
-		name: "[Gen 6] XYL Natdex BSS",
+		name: "[Gen 6] XYL National BSS",
 		desc: "Battle Spot Singles-style battles using the national dex from the X & Y Legacy romhack (pick 6, bring 3)",
 		mod: 'gen6legacy',
 		gameType: 'singles',
@@ -66,7 +66,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		banlist: ['Restricted Legendary'],
 	},
 	{
-		name: "[Gen 6] XYL Natdex VGC",
+		name: "[Gen 6] XYL National VGC",
 		desc: "VGC-style double battles using the national dex from the  X & Y Legacy romhack (pick 6, bring 4)",
 		mod: 'gen6legacy',
 		gameType: 'doubles',
@@ -79,7 +79,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	// TODO: check with Aero on the exact banlists here
 	// obviously, in a tournament format this is fine, but for ladder it's a no-go
 	{
-		name: "[Gen 6] XYL Natdex Unrestricted BSS",
+		name: "[Gen 6] XYL National Unrestricted BSS",
 		desc: "Battle Spot Singles-style battles using the national dex from the X & Y Legacy romhack (pick 6, bring 3)",
 		mod: 'gen6legacy',
 		gameType: 'singles',
@@ -90,7 +90,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		banlist: [],
 	},
 	{
-		name: "[Gen 6] XYL Natdex Unrestricted VGC",
+		name: "[Gen 6] XYL National Unrestricted VGC",
 		desc: "VGC-style double battles using the national dex from the  X & Y Legacy romhack (pick 6, bring 4)",
 		mod: 'gen6legacy',
 		gameType: 'doubles',
