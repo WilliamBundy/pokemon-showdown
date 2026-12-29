@@ -1737,7 +1737,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
       protect: ["6L1"],
     },
   },
-  nidoran♀: {
+  nidoranf: {
     inherit: false,
     learnset: {
       endure: ["6L1"],
@@ -1933,7 +1933,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
       protect: ["6L1"],
     },
   },
-  nidoran♂: {
+  nidoranm: {
     inherit: false,
     learnset: {
       endure: ["6L1"],
@@ -5227,7 +5227,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
       protect: ["6L1"],
     },
   },
-  farfetch’d: {
+  farfetchd: {
     inherit: false,
     learnset: {
       nightslash: ["6L1"],
@@ -13624,7 +13624,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
       extrasensory: ["6L1"],
     },
   },
-  unown!: {
+  unownexclamation: {
     inherit: false,
     learnset: {
       cosmicpower: ["6L1"],
@@ -13637,7 +13637,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
       extrasensory: ["6L1"],
     },
   },
-  unown?: {
+  unownquestion: {
     inherit: false,
     learnset: {
       cosmicpower: ["6L1"],
@@ -50648,7 +50648,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
       facade: ["6L1"],
       trickroom: ["6L1"],
       astonish: ["6L1"],
-      forest’scurse: ["6L1"],
+      forestscurse: ["6L1"],
       protect: ["6L1"],
     },
   },
@@ -50721,7 +50721,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
       facade: ["6L1"],
       trickroom: ["6L1"],
       astonish: ["6L1"],
-      forest’scurse: ["6L1"],
+      forestscurse: ["6L1"],
       protect: ["6L1"],
     },
   },
