@@ -2305,7 +2305,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 		pp: 15,
 		priority: 0,
 	},
-	king’sshield: {
+	kingsshield: {
 		inherit: true,
 		type: "Steel",
 		basePower: 0,
