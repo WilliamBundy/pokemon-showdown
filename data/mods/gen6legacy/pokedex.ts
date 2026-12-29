@@ -1194,12 +1194,12 @@ export const Learnsets: import('../../../sim/dex-species').ModdedSpeciesDataTabl
 		baseStats: { hp: 58, atk: 82, def: 58, spa: 82, spd: 58, spe: 58},
 		abilities: { 0: "Cursed Body", 1: "Levitate" },
 	},
-	unown!: {
+	unownexclamation: {
 		inherit: true,
 		baseStats: { hp: 58, atk: 82, def: 58, spa: 82, spd: 58, spe: 58},
 		abilities: { 0: "Cursed Body", 1: "Levitate" },
 	},
-	unown?: {
+	unownquestion: {
 		inherit: true,
 		baseStats: { hp: 58, atk: 82, def: 58, spa: 82, spd: 58, spe: 58},
 		abilities: { 0: "Cursed Body", 1: "Levitate" },
