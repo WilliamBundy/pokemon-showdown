@@ -159,7 +159,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedSpeciesDataTabl
 		baseStats: { hp: 75, atk: 100, def: 110, spa: 45, spd: 55, spe: 75},
 		abilities: { 0: "Tough Claws", 1: "Sand Rush", 2: "Sand Veil" },
 	},
-	nidoran♀: {
+	nidoranf: {
 		inherit: true,
 		baseStats: { hp: 55, atk: 47, def: 52, spa: 40, spd: 40, spe: 41},
 		abilities: { 0: "Hustle", 1: "Rivalry", 2: "Poison Point" },
@@ -174,7 +174,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedSpeciesDataTabl
 		baseStats: { hp: 90, atk: 92, def: 87, spa: 75, spd: 85, spe: 76},
 		abilities: { 0: "Sheer Force", 1: "Rivalry", 2: "Poison Point" },
 	},
-	nidoran♂: {
+	nidoranm: {
 		inherit: true,
 		baseStats: { hp: 46, atk: 57, def: 40, spa: 40, spd: 40, spe: 50},
 		abilities: { 0: "Hustle", 1: "Rivalry", 2: "Poison Point" },
