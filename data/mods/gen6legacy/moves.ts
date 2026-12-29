@@ -1558,7 +1558,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 		pp: 40,
 		priority: 0,
 	},
-	forest’scurse: {
+	forestscurse: {
 		inherit: true,
 		type: "Grass",
 		basePower: 0,
