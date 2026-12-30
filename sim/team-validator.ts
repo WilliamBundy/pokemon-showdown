@@ -2678,8 +2678,9 @@ export class TeamValidator {
 					continue;
 				}
 
+				// FIXME(will): c'mon, this should be a flag in a mod's scripts.ts! please!!!!
 				const onlyLegalAbilities = ruleTable.has('obtainableabilities');
-				const canUseAbilityPatch = dex.gen >= 8 && format.mod !== 'gen8dlc1';
+				const canUseAbilityPatch = (dex.gen >= 8 && format.mod !== 'gen8dlc1') || format.mod == 'gen6legacy';
 				if (
 					learnedGen < 7 && setSources.isHidden && !canUseAbilityPatch && onlyLegalAbilities &&
 					!dex.forGen(learnedGen).species.get(baseSpecies.name).abilities['H']
