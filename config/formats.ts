@@ -34,7 +34,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 	{
 		name: "[Gen 6] XYL BSS",
-		desc: "Battle Spot Singles-style battles using the regional dex from the X & Y Legacy romhack (pick 6, bring 3)",
+		desc: "Battle Spot Singles-style battles using the regional dex from the X & Y Legacy changes (pick 6, bring 3)",
 		mod: 'gen6legacy',
 		gameType: 'singles',
 		searchShow: true,
@@ -45,7 +45,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 	{
 		name: "[Gen 6] XYL VGC",
-		desc: "VGC-style double battles using the regional dex from the  X & Y Legacy romhack (pick 6, bring 4)",
+		desc: "VGC-style double battles using the regional dex from the  X & Y Legacy changes (pick 6, bring 4)",
 		mod: 'gen6legacy',
 		gameType: 'doubles',
 		searchShow: true,
@@ -56,7 +56,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 	{
 		name: "[Gen 6] XYL National BSS",
-		desc: "Battle Spot Singles-style battles using the national dex from the X & Y Legacy romhack (pick 6, bring 3)",
+		desc: "Battle Spot Singles-style battles using the national dex from the X & Y Legacy changes (pick 6, bring 3)",
 		mod: 'gen6legacy',
 		gameType: 'singles',
 		searchShow: true,
@@ -67,7 +67,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 	{
 		name: "[Gen 6] XYL National VGC",
-		desc: "VGC-style double battles using the national dex from the  X & Y Legacy romhack (pick 6, bring 4)",
+		desc: "VGC-style double battles using the national dex from the  X & Y Legacy changes (pick 6, bring 4)",
 		mod: 'gen6legacy',
 		gameType: 'doubles',
 		searchShow: true,
@@ -80,7 +80,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	// obviously, in a tournament format this is fine, but for ladder it's a no-go
 	{
 		name: "[Gen 6] XYL National Unrestricted BSS",
-		desc: "Battle Spot Singles-style battles using the national dex from the X & Y Legacy romhack (pick 6, bring 3)",
+		desc: "Battle Spot Singles-style battles using the national dex from the X & Y Legacy changes (pick 6, bring 3)",
 		mod: 'gen6legacy',
 		gameType: 'singles',
 		searchShow: true,
@@ -91,7 +91,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 	{
 		name: "[Gen 6] XYL National Unrestricted VGC",
-		desc: "VGC-style double battles using the national dex from the  X & Y Legacy romhack (pick 6, bring 4)",
+		desc: "VGC-style double battles using the national dex from the  X & Y Legacy changes (pick 6, bring 4)",
 		mod: 'gen6legacy',
 		gameType: 'doubles',
 		searchShow: true,
@@ -105,7 +105,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 	{
 		name: "[Gen 4] PtL BSS",
-		desc: "Battle Spot Singles-style battles using the Platinum Legacy romhack (pick 6, bring 3)",
+		desc: "Battle Spot Singles-style battles using the Platinum Legacy changes (pick 6, bring 3)",
 		mod: 'gen4legacy',
 		gameType: 'singles',
 		searchShow: true,
@@ -116,7 +116,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 	{
 		name: "[Gen 4] PtL VGC",
-		desc: "VGC-style double battles using the Platinum Legacy romhack (pick 6, bring 4)",
+		desc: "VGC-style double battles using the Platinum Legacy changes (pick 6, bring 4)",
 		mod: 'gen4legacy',
 		gameType: 'doubles',
 		searchShow: true,
@@ -127,7 +127,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 	{
 		name: "[Gen 4] PtL Sinnoh BSS",
-		desc: "Battle Spot Singles-style battles using the Platinum Legacy romhack (pick 6, bring 3)",
+		desc: "Battle Spot Singles-style battles using the Platinum Legacy changes (pick 6, bring 3)",
 		mod: 'gen4legacy',
 		gameType: 'singles',
 		searchShow: true,
@@ -138,7 +138,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 	{
 		name: "[Gen 4] PtL Sinnoh VGC",
-		desc: "VGC-style double battles using the Platinum Legacy romhack (pick 6, bring 4)",
+		desc: "VGC-style double battles using the Platinum Legacy changes (pick 6, bring 4)",
 		mod: 'gen4legacy',
 		gameType: 'doubles',
 		searchShow: true,
@@ -149,7 +149,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 	{
 		name: "[Gen 4] HGSSL BSS",
-		desc: "Battle Spot Singles-style battles using the Platinum Legacy romhack (pick 6, bring 3)",
+		desc: "Battle Spot Singles-style battles using Johto dex with the Platinum Legacy changes (pick 6, bring 3)",
 		mod: 'gen4legacy',
 		gameType: 'singles',
 		searchShow: true,
@@ -160,7 +160,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 	{
 		name: "[Gen 4] HGSSL VGC",
-		desc: "VGC-style double battles using the Platinum Legacy romhack (pick 6, bring 4)",
+		desc: "VGC-style double battles using the Johto dex with the Platinum Legacy changes (pick 6, bring 4)",
 		mod: 'gen4legacy',
 		gameType: 'doubles',
 		searchShow: true,
@@ -171,7 +171,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 	{
 		name: "[Gen 4] PtL Unrestricted BSS",
-		desc: "Battle Spot Singles-style battles using the Platinum Legacy romhack (pick 6, bring 3)",
+		desc: "Battle Spot Singles-style battles using the Platinum Legacy changes (pick 6, bring 3)",
 		mod: 'gen4legacy',
 		gameType: 'singles',
 		searchShow: true,
@@ -182,7 +182,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 	{
 		name: "[Gen 4] PtL Unrestricted VGC",
-		desc: "VGC-style double battles using the Platinum Legacy romhack (pick 6, bring 4)",
+		desc: "VGC-style double battles using the Platinum Legacy changes (pick 6, bring 4)",
 		mod: 'gen4legacy',
 		gameType: 'doubles',
 		searchShow: true,

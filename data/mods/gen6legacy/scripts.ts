@@ -1,4 +1,4 @@
 export const Scripts: ModdedBattleScriptsData = {
-	inherit: 'gen6xy',
+	inherit: 'gen6',
 	gen: 6,
 };
