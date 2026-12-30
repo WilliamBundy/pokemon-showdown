@@ -1427,17 +1427,20 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	raikou: {
 		inherit: true,
 		baseStats: { hp: 90, atk: 85, def: 75, spa: 115, spd: 100, spe: 115 },
-		abilities: { 0: "Volt Absorb", H: "Mold Breaker" }
+		abilities: { 0: "Volt Absorb", H: "Mold Breaker" },
+		unreleasedHidden: false,
 	},
 	entei: {
 		inherit: true,
 		baseStats: { hp: 115, atk: 115, def: 85, spa: 90, spd: 75, spe: 100 },
-		abilities: { 0: "Flash Fire", H: "Mold Breaker" }
+		abilities: { 0: "Flash Fire", H: "Mold Breaker" },
+		unreleasedHidden: false,
 	},
 	suicune: {
 		inherit: true,
 		baseStats: { hp: 100, atk: 75, def: 115, spa: 90, spd: 115, spe: 85 },
-		abilities: { 0: "Water Absorb", H: "Mold Breaker" }
+		abilities: { 0: "Water Absorb", H: "Mold Breaker" },
+		unreleasedHidden: false,
 	},
 	larvitar: {
 		inherit: true,
@@ -2777,7 +2780,8 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	heatran: {
 		inherit: true,
 		baseStats: { hp: 91, atk: 90, def: 106, spa: 130, spd: 106, spe: 77 },
-		abilities: { 0: "Flash Fire", H: "Flame Body" }
+		abilities: { 0: "Flash Fire", H: "Flame Body" },
+		unreleasedHidden: false,
 	},
 	regigigas: {
 		inherit: true,
@@ -3897,7 +3901,8 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	floetteeternal: {
 		inherit: true,
 		baseStats: { hp: 74, atk: 65, def: 67, spa: 125, spd: 128, spe: 92 },
-		abilities: { 0: "Flower Veil", 1: "Magic Guard", H: "Symbiosis" }
+		abilities: { 0: "Flower Veil", 1: "Magic Guard" },
+		isNonstandard: null
 	},
 	florges: {
 		inherit: true,

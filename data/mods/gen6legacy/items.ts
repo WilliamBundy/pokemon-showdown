@@ -18,6 +18,79 @@ for line in berrytable.split('\n'):
             print(f'\t\tnaturalGift: {{ basePower: {cols[i]} }},')
             print('\t},')
 */
+	darkgem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	dragongem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	electricgem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	fightinggem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	firegem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	flyinggem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	ghostgem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	grassgem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	groundgem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	icegem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	poisongem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	psychicgem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	rockgem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	steelgem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	watergem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	fairygem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	buggem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	normalgem: {
+		inherit: true,
+		isNonstandard: null,
+	},
+
 	chilanberry: {
 		inherit: true,
 		naturalGift: { basePower: 70 },
@@ -185,6 +258,12 @@ for line in berrytable.split('\n'):
 	figyberry: {
 		inherit: true,
 		naturalGift: { basePower: 70 },
+		onEat(pokemon) {
+			this.heal(pokemon.baseMaxhp / 2);
+			if (pokemon.getNature().minus === 'atk') {
+				pokemon.addVolatile('confusion');
+			}
+		},
 	},
 	tangaberry: {
 		inherit: true,
@@ -201,6 +280,12 @@ for line in berrytable.split('\n'):
 	wikiberry: {
 		inherit: true,
 		naturalGift: { basePower: 70 },
+		onEat(pokemon) {
+			this.heal(pokemon.baseMaxhp / 2);
+			if (pokemon.getNature().minus === 'spa') {
+				pokemon.addVolatile('confusion');
+			}
+		},
 	},
 	chartiberry: {
 		inherit: true,
@@ -217,6 +302,12 @@ for line in berrytable.split('\n'):
 	magoberry: {
 		inherit: true,
 		naturalGift: { basePower: 70 },
+		onEat(pokemon) {
+			this.heal(pokemon.baseMaxhp / 2);
+			if (pokemon.getNature().minus === 'spe') {
+				pokemon.addVolatile('confusion');
+			}
+		},
 	},
 	kasibberry: {
 		inherit: true,
@@ -233,6 +324,12 @@ for line in berrytable.split('\n'):
 	aguavberry: {
 		inherit: true,
 		naturalGift: { basePower: 70 },
+		onEat(pokemon) {
+			this.heal(pokemon.baseMaxhp / 2);
+			if (pokemon.getNature().minus === 'spd') {
+				pokemon.addVolatile('confusion');
+			}
+		},
 	},
 	habanberry: {
 		inherit: true,
@@ -249,6 +346,12 @@ for line in berrytable.split('\n'):
 	iapapaberry: {
 		inherit: true,
 		naturalGift: { basePower: 70 },
+		onEat(pokemon) {
+			this.heal(pokemon.baseMaxhp / 2);
+			if (pokemon.getNature().minus === 'def') {
+				pokemon.addVolatile('confusion');
+			}
+		},
 	},
 	colburberry: {
 		inherit: true,

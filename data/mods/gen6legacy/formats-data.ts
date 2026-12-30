@@ -2743,8 +2743,9 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 		tier: "NFE",
 	},
 	floetteeternal: {
-		isNonstandard: "Unobtainable",
-		tier: "Illegal",
+		isNonstandard: null,
+		tier: "OU",
+		doublesTier: "DOU",
 	},
 	florges: {
 		tier: "UU",

@@ -1469,6 +1469,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 		accuracy: 100,
 		pp: 15,
 		priority: 0,
+		flags: { pulse: 1 },
 	},
 	flatter: {
 		inherit: true,
@@ -2080,6 +2081,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 		accuracy: 90,
 		pp: 5,
 		priority: 0,
+		flags: { pulse: 1 },
 	},
 	hydropump: {
 		inherit: true,
@@ -2925,6 +2927,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 		accuracy: 100,
 		pp: 15,
 		priority: 0,
+		flags: { pulse: 1 },
 	},
 	odorsleuth: {
 		inherit: true,
@@ -4088,6 +4091,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 		accuracy: 100,
 		pp: 15,
 		priority: 0,
+		flags: { pulse: 1 },
 	},
 	spikes: {
 		inherit: true,
@@ -4971,6 +4975,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 		accuracy: 50,
 		pp: 10,
 		priority: 0,
+		flags: { pulse: 1 },
 	},
 	zenheadbutt: {
 		inherit: true,

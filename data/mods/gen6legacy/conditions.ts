@@ -1,4 +1,15 @@
 export const Conditions: import('../../../sim/dex-conditions').ModdedConditionDataTable = {
+	gem: {
+		name: 'gem',
+		duration: 1,
+		affectsFainted: true,
+		onBasePowerPriority: 14,
+		onBasePower(basePower, user, target, move) {
+			this.debug('Gem Boost');
+			return this.chainModify([5325, 4096]);
+		},
+	},
+
 	/*
 	raindance: {
 		inherit: true,

@@ -74,5 +74,42 @@ export const Abilities: import('../../../sim/dex-abilities').ModdedAbilityDataTa
 		num: 77,
 	},
 
+	normalize: {
+		inherit: false,
+		onModifyTypePriority: 1,
+		onModifyType(move, pokemon) {
+			const noModifyType = [
+				'hiddenpower', 'judgment', 'multiattack', 'naturalgift', 'revelationdance', 'struggle', 'technoblast', 'terrainpulse', 'weatherball',
+			];
+			if (!(move.isZ && move.category !== 'Status') &&
+				// TODO: Figure out actual interaction
+				(!noModifyType.includes(move.id) || this.activeMove?.isMax) && !(move.name === 'Tera Blast' && pokemon.terastallized)) {
+				move.type = 'Normal';
+				move.typeChangerBoosted = this.effect;
+			}
+		},
+		onBasePowerPriority: 23,
+		onBasePower(basePower, pokemon, target, move) {
+			if (move.typeChangerBoosted === this.effect) return this.chainModify([5325, 4096]);
+		},
+		flags: {},
+		name: "Normalize",
+		rating: 0,
+		num: 96,
+	},
+
+	weakarmor: {
+		inherit: false,
+		onDamagingHit(damage, target, source, move) {
+			if (move.category === 'Physical') {
+				this.boost({ def: -1, spe: 2 }, target, target);
+			}
+		},
+		flags: {},
+		name: "Weak Armor",
+		rating: 1,
+		num: 133,
+	},
+
 
 };
