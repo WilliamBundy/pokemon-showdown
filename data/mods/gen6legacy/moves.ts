@@ -2413,7 +2413,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 	},
 
 	// NOTE: changed
-	lightofruin: {a
+	lightofruin: {
 		inherit:false,
 		num: 617,
 		accuracy: 90,
