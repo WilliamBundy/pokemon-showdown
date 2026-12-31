@@ -18,6 +18,14 @@ for line in berrytable.split('\n'):
             print(f'\t\tnaturalGift: {{ basePower: {cols[i]} }},')
             print('\t},')
 */
+	latiasite: {
+		inherit: true,
+		isNonstandard: null,
+	},
+	latiosite: {
+		inherit: true,
+		isNonstandard: null,
+	},
 	darkgem: {
 		inherit: true,
 		isNonstandard: null,

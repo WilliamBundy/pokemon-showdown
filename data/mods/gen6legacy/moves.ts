@@ -1469,7 +1469,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 		accuracy: 100,
 		pp: 15,
 		priority: 0,
-		flags: { pulse: 1 },
+		flags: { pulse: 1, protect: 1, mirror: 1, metronome: 1 },
 	},
 	flatter: {
 		inherit: true,
@@ -2081,7 +2081,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 		accuracy: 90,
 		pp: 5,
 		priority: 0,
-		flags: { pulse: 1 },
+		flags: { pulse: 1, recharge: 1, protect: 1, mirror: 1, metronome: 1 },
 	},
 	hydropump: {
 		inherit: true,
@@ -2413,7 +2413,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 	},
 
 	// NOTE: changed
-	lightofruin: {
+	lightofruin: {a
 		inherit:false,
 		num: 617,
 		accuracy: 90,
@@ -2939,7 +2939,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 		accuracy: 100,
 		pp: 15,
 		priority: 0,
-		flags: { pulse: 1 },
+		flags: { pulse:1, protect: 1, mirror: 1, metronome: 1, bullet: 1 },
 	},
 	odorsleuth: {
 		inherit: true,
@@ -4103,7 +4103,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 		accuracy: 100,
 		pp: 15,
 		priority: 0,
-		flags: { pulse: 1 },
+		flags: { pulse: 1, protect: 1, mirror: 1, metronome: 1 },
 	},
 	spikes: {
 		inherit: true,
@@ -4987,7 +4987,7 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 		accuracy: 50,
 		pp: 10,
 		priority: 0,
-		flags: { pulse: 1 },
+		flags: { pulse:1, protect: 1, mirror: 1, metronome: 1, bullet: 1 },
 	},
 	zenheadbutt: {
 		inherit: true,
