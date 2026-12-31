@@ -2411,14 +2411,26 @@ export const Moves: import('../../../sim/dex-species').ModdedMoveDataTable = {
 		pp: 30,
 		priority: 0,
 	},
+
+	// NOTE: changed
 	lightofruin: {
-		inherit: true,
-		type: "Fairy",
-		basePower: 140,
+		inherit:false,
+		num: 617,
 		accuracy: 90,
+		basePower: 140,
+		category: "Special",
+		isNonstandard: null,
+		tags: [],
+		name: "Light of Ruin",
 		pp: 5,
 		priority: 0,
+		flags: { protect: 1, mirror: 1 },
+		recoil: [1, 2],
+		target: "normal",
+		type: "Fairy",
+		contestType: "Beautiful",
 	},
+
 	lockon: {
 		inherit: true,
 		type: "Normal",
