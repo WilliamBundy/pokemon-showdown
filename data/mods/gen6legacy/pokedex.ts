@@ -2,17 +2,21 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	bulbasaur: {
 		inherit: true,
 		baseStats: { hp: 45, atk: 49, def: 49, spa: 65, spd: 65, spe: 45 },
-		abilities: { 0: "Overgrow", H: "Chlorophyll" }
+		abilities: { 0: "Overgrow", H: "Chlorophyll" },
+
+		unreleasedHidden: false,
 	},
 	ivysaur: {
 		inherit: true,
 		baseStats: { hp: 60, atk: 62, def: 63, spa: 80, spd: 80, spe: 60 },
-		abilities: { 0: "Overgrow", H: "Chlorophyll" }
+		abilities: { 0: "Overgrow", H: "Chlorophyll" },
+		unreleasedHidden: false,
 	},
 	venusaur: {
 		inherit: true,
 		baseStats: { hp: 80, atk: 82, def: 83, spa: 100, spd: 100, spe: 80 },
-		abilities: { 0: "Overgrow", H: "Chlorophyll" }
+		abilities: { 0: "Overgrow", H: "Chlorophyll" },
+		unreleasedHidden: false,
 	},
 	venusaurmega: {
 		inherit: true,
@@ -22,17 +26,20 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	charmander: {
 		inherit: true,
 		baseStats: { hp: 39, atk: 52, def: 43, spa: 60, spd: 50, spe: 65 },
-		abilities: { 0: "Blaze", H: "Solar Power" }
+		abilities: { 0: "Blaze", H: "Solar Power" },
+		unreleasedHidden: false,
 	},
 	charmeleon: {
 		inherit: true,
 		baseStats: { hp: 58, atk: 64, def: 58, spa: 80, spd: 65, spe: 80 },
-		abilities: { 0: "Blaze", H: "Solar Power" }
+		abilities: { 0: "Blaze", H: "Solar Power" },
+		unreleasedHidden: false,
 	},
 	charizard: {
 		inherit: true,
 		baseStats: { hp: 78, atk: 84, def: 78, spa: 109, spd: 85, spe: 100 },
-		abilities: { 0: "Blaze", H: "Solar Power" }
+		abilities: { 0: "Blaze", H: "Solar Power" },
+		unreleasedHidden: false,
 	},
 	charizardmegax: {
 		inherit: true,
@@ -47,17 +54,20 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	squirtle: {
 		inherit: true,
 		baseStats: { hp: 44, atk: 48, def: 65, spa: 50, spd: 64, spe: 43 },
-		abilities: { 0: "Torrent", H: "Rain Dish" }
+		abilities: { 0: "Torrent", H: "Rain Dish" },
+		unreleasedHidden: false,
 	},
 	wartortle: {
 		inherit: true,
 		baseStats: { hp: 59, atk: 63, def: 80, spa: 65, spd: 80, spe: 58 },
-		abilities: { 0: "Torrent", H: "Rain Dish" }
+		abilities: { 0: "Torrent", H: "Rain Dish" },
+		unreleasedHidden: false,
 	},
 	blastoise: {
 		inherit: true,
 		baseStats: { hp: 79, atk: 83, def: 100, spa: 85, spd: 105, spe: 78 },
-		abilities: { 0: "Torrent", H: "Rain Dish" }
+		abilities: { 0: "Torrent", H: "Rain Dish" },
+		unreleasedHidden: false,
 	},
 	blastoisemega: {
 		inherit: true,
@@ -817,47 +827,57 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	chikorita: {
 		inherit: true,
 		baseStats: { hp: 45, atk: 49, def: 65, spa: 49, spd: 65, spe: 45 },
-		abilities: { 0: "Overgrow", H: "Sweet Veil" }
+		abilities: { 0: "Overgrow", H: "Sweet Veil" },
+		unreleasedHidden: false,
 	},
 	bayleef: {
 		inherit: true,
 		baseStats: { hp: 60, atk: 62, def: 80, spa: 63, spd: 80, spe: 60 },
-		abilities: { 0: "Overgrow", H: "Sweet Veil" }
+		abilities: { 0: "Overgrow", H: "Sweet Veil" },
+		unreleasedHidden: false,
 	},
 	meganium: {
 		inherit: true,
 		baseStats: { hp: 80, atk: 82, def: 100, spa: 83, spd: 100, spe: 80 },
-		abilities: { 0: "Overgrow", H: "Sweet Veil" }
+		abilities: { 0: "Overgrow", H: "Sweet Veil" },
+		unreleasedHidden: false,
 	},
 	cyndaquil: {
 		inherit: true,
 		baseStats: { hp: 39, atk: 52, def: 43, spa: 60, spd: 50, spe: 65 },
-		abilities: { 0: "Blaze", H: "Unnerve" }
+		abilities: { 0: "Blaze", H: "Unnerve" },
+		unreleasedHidden: false,
 	},
 	quilava: {
 		inherit: true,
 		baseStats: { hp: 58, atk: 64, def: 58, spa: 80, spd: 65, spe: 80 },
-		abilities: { 0: "Blaze", H: "Unnerve" }
+		abilities: { 0: "Blaze", H: "Unnerve" },
+		unreleasedHidden: false,
 	},
 	typhlosion: {
 		inherit: true,
 		baseStats: { hp: 78, atk: 84, def: 78, spa: 109, spd: 85, spe: 100 },
-		abilities: { 0: "Blaze", H: "Unnerve" }
+		abilities: { 0: "Blaze", H: "Unnerve" },
+		unreleasedHidden: false,
 	},
 	totodile: {
 		inherit: true,
 		baseStats: { hp: 50, atk: 65, def: 64, spa: 44, spd: 48, spe: 43 },
-		abilities: { 0: "Torrent", H: "Sheer Force" }
+		abilities: { 0: "Torrent", H: "Sheer Force" },
+
+		unreleasedHidden: false,
 	},
 	croconaw: {
 		inherit: true,
 		baseStats: { hp: 65, atk: 80, def: 80, spa: 59, spd: 63, spe: 58 },
-		abilities: { 0: "Torrent", H: "Sheer Force" }
+		abilities: { 0: "Torrent", H: "Sheer Force" },
+		unreleasedHidden: false,
 	},
 	feraligatr: {
 		inherit: true,
 		baseStats: { hp: 85, atk: 105, def: 100, spa: 79, spd: 83, spe: 78 },
-		abilities: { 0: "Torrent", H: "Sheer Force" }
+		abilities: { 0: "Torrent", H: "Sheer Force" },
+		unreleasedHidden: false,
 	},
 	sentret: {
 		inherit: true,
@@ -1480,17 +1500,20 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	treecko: {
 		inherit: true,
 		baseStats: { hp: 40, atk: 50, def: 35, spa: 65, spd: 50, spe: 70 },
-		abilities: { 0: "Overgrow", H: "Unburden" }
+		abilities: { 0: "Overgrow", H: "Unburden" },
+		unreleasedHidden: false,
 	},
 	grovyle: {
 		inherit: true,
 		baseStats: { hp: 50, atk: 70, def: 45, spa: 85, spd: 60, spe: 95 },
-		abilities: { 0: "Overgrow", H: "Unburden" }
+		abilities: { 0: "Overgrow", H: "Unburden" },
+		unreleasedHidden: false,
 	},
 	sceptile: {
 		inherit: true,
 		baseStats: { hp: 70, atk: 100, def: 65, spa: 110, spd: 70, spe: 120 },
-		abilities: { 0: "Overgrow", H: "Harvest" }
+		abilities: { 0: "Overgrow", H: "Harvest" },
+		unreleasedHidden: false,
 	},
 	torchic: {
 		inherit: true,
@@ -1505,27 +1528,33 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	blaziken: {
 		inherit: true,
 		baseStats: { hp: 80, atk: 120, def: 70, spa: 110, spd: 70, spe: 85 },
-		abilities: { 0: "Blaze", H: "Speed Boost" }
+		abilities: { 0: "Blaze", H: "Speed Boost" },
+		unreleasedHidden: false,
 	},
 	blazikenmega: {
 		inherit: true,
 		baseStats: { hp: 80, atk: 160, def: 80, spa: 130, spd: 80, spe: 105 },
-		abilities: { 0: "Speed Boost" }
+		abilities: { 0: "Speed Boost" },
+
+		unreleasedHidden: false,
 	},
 	mudkip: {
 		inherit: true,
 		baseStats: { hp: 50, atk: 70, def: 50, spa: 50, spd: 50, spe: 40 },
-		abilities: { 0: "Torrent", H: "Damp" }
+		abilities: { 0: "Torrent", H: "Damp" },
+		unreleasedHidden: false,
 	},
 	marshtomp: {
 		inherit: true,
 		baseStats: { hp: 70, atk: 85, def: 70, spa: 60, spd: 70, spe: 50 },
-		abilities: { 0: "Torrent", H: "Damp" }
+		abilities: { 0: "Torrent", H: "Damp" },
+		unreleasedHidden: false,
 	},
 	swampert: {
 		inherit: true,
 		baseStats: { hp: 100, atk: 110, def: 90, spa: 85, spd: 90, spe: 60 },
-		abilities: { 0: "Torrent", H: "Damp" }
+		abilities: { 0: "Torrent", H: "Damp" },
+		unreleasedHidden: false,
 	},
 	poochyena: {
 		inherit: true,
@@ -2841,47 +2870,56 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	snivy: {
 		inherit: true,
 		baseStats: { hp: 45, atk: 45, def: 55, spa: 45, spd: 55, spe: 63 },
-		abilities: { 0: "Overgrow", H: "Contrary" }
+		abilities: { 0: "Overgrow", H: "Contrary" },
+		unreleasedHidden: false,
 	},
 	servine: {
 		inherit: true,
 		baseStats: { hp: 60, atk: 60, def: 75, spa: 60, spd: 75, spe: 83 },
-		abilities: { 0: "Overgrow", H: "Contrary" }
+		abilities: { 0: "Overgrow", H: "Contrary" },
+		unreleasedHidden: false,
 	},
 	serperior: {
 		inherit: true,
 		baseStats: { hp: 75, atk: 75, def: 95, spa: 75, spd: 95, spe: 113 },
-		abilities: { 0: "Overgrow", H: "Contrary" }
+		abilities: { 0: "Overgrow", H: "Contrary" },
+		unreleasedHidden: false,
 	},
 	tepig: {
 		inherit: true,
 		baseStats: { hp: 65, atk: 63, def: 45, spa: 45, spd: 45, spe: 45 },
-		abilities: { 0: "Blaze", H: "Thick Fat" }
+		abilities: { 0: "Blaze", H: "Thick Fat" },
+		unreleasedHidden: false,
 	},
 	pignite: {
 		inherit: true,
 		baseStats: { hp: 90, atk: 93, def: 55, spa: 70, spd: 55, spe: 55 },
-		abilities: { 0: "Blaze", H: "Thick Fat" }
+		abilities: { 0: "Blaze", H: "Thick Fat" },
+		unreleasedHidden: false,
 	},
 	emboar: {
 		inherit: true,
 		baseStats: { hp: 110, atk: 123, def: 70, spa: 90, spd: 70, spe: 65 },
-		abilities: { 0: "Blaze", H: "Reckless" }
+		abilities: { 0: "Blaze", H: "Reckless" },
+		unreleasedHidden: false,
 	},
 	oshawott: {
 		inherit: true,
 		baseStats: { hp: 55, atk: 55, def: 45, spa: 63, spd: 45, spe: 45 },
-		abilities: { 0: "Torrent", H: "Water Veil" }
+		abilities: { 0: "Torrent", H: "Water Veil" },
+		unreleasedHidden: false,
 	},
 	dewott: {
 		inherit: true,
 		baseStats: { hp: 75, atk: 86, def: 60, spa: 72, spd: 60, spe: 60 },
-		abilities: { 0: "Torrent", H: "Water Veil" }
+		abilities: { 0: "Torrent", H: "Water Veil" },
+		unreleasedHidden: false,
 	},
 	samurott: {
 		inherit: true,
 		baseStats: { hp: 95, atk: 116, def: 85, spa: 92, spd: 70, spe: 70 },
-		abilities: { 0: "Torrent", H: "Intimidate" }
+		abilities: { 0: "Torrent", H: "Intimidate" },
+		unreleasedHidden: false,
 	},
 	patrat: {
 		inherit: true,
@@ -3661,47 +3699,56 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	chespin: {
 		inherit: true,
 		baseStats: { hp: 56, atk: 61, def: 65, spa: 48, spd: 45, spe: 38 },
-		abilities: { 0: "Overgrow", H: "Bulletproof" }
+		abilities: { 0: "Overgrow", H: "Bulletproof" },
+		unreleasedHidden: false,
 	},
 	quilladin: {
 		inherit: true,
 		baseStats: { hp: 61, atk: 78, def: 95, spa: 56, spd: 58, spe: 57 },
-		abilities: { 0: "Overgrow", H: "Bulletproof" }
+		abilities: { 0: "Overgrow", H: "Bulletproof" },
+		unreleasedHidden: false,
 	},
 	chesnaught: {
 		inherit: true,
 		baseStats: { hp: 88, atk: 107, def: 122, spa: 74, spd: 75, spe: 64 },
-		abilities: { 0: "Overgrow", H: "Bulletproof" }
+		abilities: { 0: "Overgrow", H: "Bulletproof" },
+		unreleasedHidden: false,
 	},
 	fennekin: {
 		inherit: true,
 		baseStats: { hp: 40, atk: 45, def: 40, spa: 62, spd: 60, spe: 60 },
-		abilities: { 0: "Blaze", H: "Magician" }
+		abilities: { 0: "Blaze", H: "Magician" },
+		unreleasedHidden: false,
 	},
 	braixen: {
 		inherit: true,
 		baseStats: { hp: 59, atk: 59, def: 58, spa: 90, spd: 70, spe: 73 },
-		abilities: { 0: "Blaze", H: "Magician" }
+		abilities: { 0: "Blaze", H: "Magician" },
+		unreleasedHidden: false,
 	},
 	delphox: {
 		inherit: true,
 		baseStats: { hp: 75, atk: 69, def: 72, spa: 114, spd: 100, spe: 104 },
-		abilities: { 0: "Blaze", H: "Magician" }
+		abilities: { 0: "Blaze", H: "Magician" },
+		unreleasedHidden: false,
 	},
 	froakie: {
 		inherit: true,
 		baseStats: { hp: 41, atk: 56, def: 40, spa: 62, spd: 44, spe: 71 },
-		abilities: { 0: "Torrent", H: "Protean" }
+		abilities: { 0: "Torrent", H: "Protean" },
+		unreleasedHidden: false,
 	},
 	frogadier: {
 		inherit: true,
 		baseStats: { hp: 54, atk: 63, def: 52, spa: 83, spd: 56, spe: 97 },
-		abilities: { 0: "Torrent", H: "Protean" }
+		abilities: { 0: "Torrent", H: "Protean" },
+		unreleasedHidden: false,
 	},
 	greninja: {
 		inherit: true,
 		baseStats: { hp: 72, atk: 95, def: 67, spa: 103, spd: 71, spe: 122 },
-		abilities: { 0: "Torrent", H: "Protean" }
+		abilities: { 0: "Torrent", H: "Protean" },
+		unreleasedHidden: false,
 	},
 	bunnelby: {
 		inherit: true,

@@ -1117,6 +1117,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	blazikenmega: {
 		tier: "Uber",
 		doublesTier: "(DUU)",
+		isNonstandard: null
 	},
 	mudkip: {
 		tier: "LC",
@@ -1648,14 +1649,17 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	latiasmega: {
 		tier: "OU",
 		doublesTier: "(DUU)",
+		isNonstandard: null
 	},
 	latios: {
 		tier: "OU",
 		doublesTier: "DOU",
+
 	},
 	latiosmega: {
 		tier: "(OU)",
 		doublesTier: "(DOU)",
+		isNonstandard: null
 	},
 	kyogre: {
 		tier: "Uber",
