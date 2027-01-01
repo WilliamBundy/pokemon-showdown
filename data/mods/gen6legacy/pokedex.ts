@@ -4133,7 +4133,7 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	dragalge: {
 		inherit: true,
 		baseStats: { hp: 76, atk: 75, def: 90, spa: 97, spd: 123, spe: 44 },
-		abilities: { 0: "Poison Point", 1: "Adaptability", H: "Liquid Ooze" }
+		abilities: { 0: "Poison Point", 1: "Adaptability", H: "Liquid Ooze" },
 		unreleasedHidden: false,
 	},
 	clauncher: {
