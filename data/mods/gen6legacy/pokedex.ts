@@ -777,17 +777,20 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	articuno: {
 		inherit: true,
 		baseStats: { hp: 90, atk: 75, def: 100, spa: 105, spd: 125, spe: 85 },
-		abilities: { 0: "Pressure", H: "Snow Cloak" }
+		abilities: { 0: "Pressure", H: "Snow Cloak" },
+		unreleasedHidden: false,
 	},
 	zapdos: {
 		inherit: true,
 		baseStats: { hp: 90, atk: 90, def: 85, spa: 125, spd: 90, spe: 100 },
-		abilities: { 0: "Pressure", H: "Static" }
+		abilities: { 0: "Pressure", H: "Static" },
+		unreleasedHidden: false,
 	},
 	moltres: {
 		inherit: true,
 		baseStats: { hp: 90, atk: 100, def: 90, spa: 125, spd: 85, spe: 90 },
-		abilities: { 0: "Pressure", H: "Flame Body" }
+		abilities: { 0: "Pressure", H: "Flame Body" },
+		unreleasedHidden: false,
 	},
 	dratini: {
 		inherit: true,
@@ -4124,12 +4127,14 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	skrelp: {
 		inherit: true,
 		baseStats: { hp: 55, atk: 60, def: 60, spa: 70, spd: 75, spe: 30 },
-		abilities: { 0: "Poison Point", 1: "Adaptability", H: "Liquid Ooze" }
+		abilities: { 0: "Poison Point", 1: "Adaptability", H: "Liquid Ooze" },
+		unreleasedHidden: false
 	},
 	dragalge: {
 		inherit: true,
 		baseStats: { hp: 76, atk: 75, def: 90, spa: 97, spd: 123, spe: 44 },
 		abilities: { 0: "Poison Point", 1: "Adaptability", H: "Liquid Ooze" }
+		unreleasedHidden: false,
 	},
 	clauncher: {
 		inherit: true,
@@ -4154,27 +4159,31 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	tyrunt: {
 		inherit: true,
 		baseStats: { hp: 58, atk: 89, def: 77, spa: 45, spd: 45, spe: 48 },
-		abilities: { 0: "Strong Jaw", 1: "Sturdy", H: "Intimidate" }
+		abilities: { 0: "Strong Jaw", 1: "Sturdy", H: "Intimidate" },
+		unreleasedHidden: false,
 	},
 	tyrantrum: {
 		inherit: true,
 		baseStats: { hp: 82, atk: 121, def: 119, spa: 69, spd: 59, spe: 71 },
-		abilities: { 0: "Strong Jaw", 1: "Rock Head", H: "Intimidate" }
+		abilities: { 0: "Strong Jaw", 1: "Rock Head", H: "Intimidate" },
+		unreleasedHidden: false,
 	},
 	amaura: {
 		inherit: true,
 		baseStats: { hp: 87, atk: 46, def: 58, spa: 77, spd: 68, spe: 26 },
 		abilities: { 0: "Refrigerate", 1: "Wonder Skin", H: "Snow Warning" }
+		unreleasedHidden: false,
 	},
 	aurorus: {
 		inherit: true,
 		baseStats: { hp: 123, atk: 57, def: 92, spa: 114, spd: 102, spe: 33 },
-		abilities: { 0: "Refrigerate", 1: "Wonder Skin", H: "Snow Warning" }
+		abilities: { 0: "Refrigerate", 1: "Wonder Skin", H: "Snow Warning" },
+		unreleasedHidden: false
 	},
 	sylveon: {
 		inherit: true,
 		baseStats: { hp: 95, atk: 65, def: 65, spa: 110, spd: 130, spe: 60 },
-		abilities: { 0: "Cute Charm", 1: "Frisk", H: "Pixilate" }
+		abilities: { 0: "Cute Charm", 1: "Frisk", H: "Pixilate" },
 	},
 	hawlucha: {
 		inherit: true,
