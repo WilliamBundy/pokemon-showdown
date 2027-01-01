@@ -4171,7 +4171,7 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 	amaura: {
 		inherit: true,
 		baseStats: { hp: 87, atk: 46, def: 58, spa: 77, spd: 68, spe: 26 },
-		abilities: { 0: "Refrigerate", 1: "Wonder Skin", H: "Snow Warning" }
+		abilities: { 0: "Refrigerate", 1: "Wonder Skin", H: "Snow Warning" },
 		unreleasedHidden: false,
 	},
 	aurorus: {
